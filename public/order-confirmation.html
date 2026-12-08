@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation | PJP Gas Trading</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="style-shop.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+
+</head>
+
+<body>
+
+    <!-- WEBSITE HEADER -->
+    <header class="navbar navbar-expand-lg fixed-top navbar-dark px-3 px-md-5">
+        <a href="index.html" class="brand">
+            <img src="assets/logo-white.png" alt="PJP Gas Trading">
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-lg-last ms-auto">
+            <a href="shop.html" class="btn-white text-nowrap">Padeliver Na!</a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+                aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+
+        <nav class="collapse navbar-collapse justify-content-end" id="mainMenu">
+            <ul>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products-and-services.html">Products &amp; Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ORDER CONFIRMATION -->
+    <main class="confirmation-container">
+        <div class="confirmation-button">
+            <a href="shop.html" class="back-to-shop">
+                BACK TO SHOP
+            </a>
+        </div>
+
+        <!-- CONFIRMATION HEADER -->
+        <section class="confirmation-header">
+            <span class="confirmation-label" id="order-status-label">ORDER SENT</span>
+
+            <h1>SALAMAT, !</h1>
+
+            <p id="order-status-message">
+                Nakarating na sa amin ang iyong order. Mangyaring maghintay lamang
+                ng text o tawag mula sa amin para sa status ng iyong order.
+            </p>
+
+            <p class="order-reference">
+                PJP-DEMO-001 • November 18, 2026
+            </p>
+        </section>
+
+        <!-- ORDER DETAILS -->
+        <div class="confirmation-grid">
+
+            <!-- LEFT COLUMN -->
+            <section class="confirmation-card">
+                <h2>YOUR REQUEST</h2>
+
+                <!-- FIRST ITEM -->
+                <div class="confirmation-item">
+
+                    <div class="item-detail">
+                        <span>Quantity</span>
+                    </div>
+
+                    <p class="price-confirmation">
+
+                    </p>
+                </div>
+
+                <!-- TOTAL -->
+                <div class="order-total">
+                    <h3>FINAL TOTAL: </h3>
+                </div>
+
+                <p class="confirmation-note">
+                </p>
+            </section>
+
+            <!-- RIGHT COLUMN -->
+            <section class="confirmation-card">
+                <h2>DELIVERY / PICKUP DETAILS</h2>
+
+                <span class="delivery-label"></span>
+
+                <div class="customer-details">
+                </div>
+
+                <p class="delivery-address">
+                </p>
+
+                <div class="delivery-info">
+
+                </div>
+            </section>
+
+        </div>
+
+        <!-- WHAT HAPPENS NEXT -->
+        <section class="next-steps">
+            <h2>WHAT HAPPENS NEXT?</h2>
+
+            <div class="steps-grid">
+
+                <div class="step">
+                    <span class="step-number">01</span>
+
+                    <h3>Keep your phone nearby</h3>
+
+                    <p>
+                        Kokontakin ka namin para i-confirm ang availability,
+                        pricing, delivery coverage, at payment arrangements.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <span class="step-number">02</span>
+
+                    <h3>Prepare your empty tank</h3>
+
+                    <p>
+                        Kung magpapa-refill, ihanda lang ang empty cylinder mo.
+                        Kung brand-new set naman, ipa-check sa store ang seal
+                        at kung may maayos ang fit ng accessories.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CHANGE YOUR REQUEST -->
+        <section class="change-request">
+            <h2>NEED TO CHANGE YOUR REQUEST?</h2>
+
+            <p>
+                Tumawag o mag-text sa 0918-214-7935 o 0917-841-5771 at
+                ibigay ang iyong order reference number. Mag-message o
+                tumawag bago ma-dispatch ang order kung may babaguhin o
+                ika-cancel sa order.
+            </p>
+        </section>
+        <button type="button" id="return-to-top" aria-label="Return to top" title="Return to top">↑ Top</button>
+
+    </main>
+
+    <!-- WEBSITE FOOTER -->
+    <footer id="contact">
+        <div class="foot-top">
+            <a href="index.html" class="brand">
+                <img src="assets/logo-white.png" alt="PJP Gas Trading">
+            </a>
+            <ul>
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+                <li>
+                    <a href="products-and-services.html">Products &amp; Services</a>
+                </li>
+                <li>
+                    <a href="shop.html" class="btn-white">Padeliver Na!</a>
+                </li>
+            </ul>
+        </div>
+        <section class="contact-sec">
+            <h3>Contact</h3>
+            <p>
+                <a href="tel:+639182167935" style="color: #fff; text-decoration: none">0918-214-7935</a><br>
+                <a href="tel:+639178415771" style="color: #fff; text-decoration: none">0917-841-5771</a>
+            </p>
+        </section>
+        <section class="visit-sec">
+            <h3>Visit Us</h3>
+            <address>
+                Nieves Cruz St.<br />
+                Bunducan, Bocaue, Bulacan, Philippines<br />
+                (Katabi ng "DJ's Korean Baby Diapers")
+            </address>
+        </section>
+        <section class="map-sec">
+            <h3>Map</h3>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d603.1641932920595!2d120.94349078377157!3d14.788246294600894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sph!4v1795696767038!5m2!1sen!2sph"
+                width="600" height="450" allowfullscreen="" loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+        </section>
+        <p class="legal">
+            © 2026 PJP Gas Trading. All rights reserved. Select images, trademarks, and product names are the
+            property of Sunrise LPG Refilling Plant Inc. and are used with permission.
+        </p>
+    </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const returnToTopBtn = document.getElementById("return-to-top");
+            if (!returnToTopBtn) return;
+
+            const toggleReturnToTop = () => {
+                returnToTopBtn.classList.toggle("show", window.scrollY > 300);
+            };
+
+            window.addEventListener("scroll", toggleReturnToTop, { passive: true });
+            toggleReturnToTop();
+
+            returnToTopBtn.addEventListener("click", () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: "smooth"
+                });
+            });
+        });
+
+        document.addEventListener("DOMContentLoaded", async () => {
+            const orderId = new URLSearchParams(window.location.search).get("id");
+            if (!orderId) return;
+
+            const res = await fetch(`/api/orders/${encodeURIComponent(orderId)}`);
+            if (!res.ok) return;
+
+            const { order, items } = await res.json();
+            const statusLabelEl = document.getElementById("order-status-label");
+            const statusMsgEl = document.getElementById("order-status-message");
+
+            // Determine effective status from orders.ORD_STATUS and delivery.DEL_STATUS
+            const effectiveStatus =
+                order.DEL_STATUS === "Out for delivery" ? "Out for delivery" : order.ORD_STATUS;
+
+            const STATUS_DISPLAY = {
+                Pending: {
+                    label: "ORDER SENT",
+                    color: "#b32400",
+                    message:
+                        "Nakarating na sa amin ang iyong order. Mangyaring maghintay lamang ng text o tawag mula sa amin para sa status ng iyong order o irefresh lamang ang page na ito."
+                },
+                Confirmed: {
+                    label: "ORDER CONFIRMED",
+                    color: "#0d6efd",
+                    message:
+                        "Na-confirm na ang iyong order at inihahanda na ito ng aming staff."
+                },
+                "Out for delivery": {
+                    label: "OUT FOR DELIVERY",
+                    color: "#d97706",
+                    message:
+                        "Papunta na ang aming delivery rider sa iyong address. Mangyaring ihanda ang bayad."
+                },
+                "Ready for pick-up": {
+                    label: "READY FOR PICK-UP",
+                    color: "#0d6efd",
+                    message:
+                        "Handa na ang iyong order para i-pick up sa aming tindahan sa Bunducan, Bocaue, Bulacan."
+                },
+                Completed: {
+                    label: "ORDER COMPLETED",
+                    color: "#198754",
+                    message:
+                        "Tapos na at naibigay na ang iyong order. Salamat sa pagtangkilik sa PJP Gas Trading!"
+                },
+                Canceled: {
+                    label: "ORDER CANCELED",
+                    color: "#dc3545",
+                    message:
+                        "Nakansela ang order na ito. Makipag-ugnayan sa amin kung may katanungan."
+                }
+            };
+
+            const currentDisplay = STATUS_DISPLAY[effectiveStatus] || STATUS_DISPLAY.Pending;
+
+            if (statusLabelEl) {
+                statusLabelEl.textContent = currentDisplay.label;
+                statusLabelEl.style.color = currentDisplay.color;
+            }
+            if (statusMsgEl) {
+                statusMsgEl.textContent = currentDisplay.message;
+            }
+
+            document.querySelector(".confirmation-header h1").textContent =
+                `SALAMAT, ${order.CUST_NAME.toUpperCase()}!`;
+            document.querySelector(".order-reference").textContent =
+                `${order.formattedRef} • ${order.formattedDate}`;
+
+            const itemDetailEl = document.querySelector(".confirmation-item .item-detail");
+            itemDetailEl.innerHTML = items
+                .map(
+                    (i) =>
+                        `<p class="mb-1"><strong>${i.ORDITM_QTY} × ${i.PROD_NAME}</strong> — ₱${(
+                            Number(i.PROD_PRICE) * i.ORDITM_QTY
+                        ).toFixed(2)}</p>`
+                )
+                .join("");
+
+            document.querySelector(".order-total h3").textContent =
+                `FINAL TOTAL: ₱${Number(order.ORD_TOTAL).toLocaleString("en-PH", { minimumFractionDigits: 2 })}`;
+
+            document.querySelector(".delivery-label").textContent = order.ORD_TYPE.toUpperCase();
+            document.querySelector(".customer-details").textContent =
+                `${order.CUST_NAME} • ${order.CUST_PHNUM}`;
+
+            document.querySelector(".delivery-address").textContent =
+                order.ORD_TYPE === "Pick-up"
+                    ? "Store Pickup — Nieves Cruz St., Bunducan, Bocaue, Bulacan"
+                    : `${order.DEL_STREET}, Brgy. ${order.DEL_BRGY}, ${order.DEL_CITY_PROV}`;
+
+            if (order.DEL_LANDMARK) {
+                document.querySelector(".delivery-info").textContent = `Landmark: ${order.DEL_LANDMARK}`;
+            }
+        });
+    </script>
+</body>
+
+</html>

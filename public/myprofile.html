@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile | PJP Gas Trading</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link rel="stylesheet" href="style-shop.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <script src="js/cart.js" defer>event.preventDefault();</script>
+</head>
+
+<body>
+  <!-- WEBSITE HEADER -->
+  <header class="navbar navbar-expand-lg fixed-top navbar-dark px-3 px-md-5">
+    <a href="index.html" class="brand">
+      <img src="assets/logo-white.png" alt="PJP Gas Trading">
+    </a>
+
+    <nav class="collapse navbar-collapse justify-content-end" id="mainMenu">
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products-and-services.html">Products &amp; Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="profile" id="profile-page">
+      <a class="back-link" href="shop.html">Back to shop</a>
+
+      <div id="profile-container">
+        <h1>My Profile</h1>
+        <p class="lead">Manage your contact details and delivery information.</p>
+        <div class="toast" id="saved-toast" role="status">Your changes have been saved.</div>
+
+        <form id="profile-form" novalidate>
+          <div class="profile-grid">
+            <div>
+              <!-- Personal Information Section -->
+              <section class="profile-section">
+                <h2>Personal Information</h2>
+                <div class="row">
+                  <div class="field" id="name-field">
+                    <div class="value-label">Full name</div>
+                    <div class="value-display" data-view="name"></div>
+                    <input type="text" id="name" name="name" class="profile-input" autocomplete="name">
+                    <p class="field-error">Full name is required.</p>
+                  </div>
+                  <div class="field" id="mobile-field">
+                    <div class="value-label">Mobile number</div>
+                    <div class="value-display" data-view="mobile"></div>
+                    <input type="tel" id="mobile" name="mobile" class="profile-input" autocomplete="tel">
+                    <p class="field-error">Mobile number is required.</p>
+                  </div>
+                </div>
+                <div class="field" id="email-field">
+                  <div class="value-label">Email address</div>
+                  <div class="value-display" data-view="email"></div>
+                  <input type="email" id="email" name="email" class="profile-input" autocomplete="email">
+                  <p class="field-error">Enter an email like you@example.com.</p>
+                </div>
+              </section>
+
+              <!-- Delivery Information Section -->
+              <section class="profile-section">
+                <h2>Delivery Information</h2>
+                <div class="field">
+                  <div class="value-label">Street / house number</div>
+                  <div class="value-display" data-view="street"></div>
+                  <input type="text" id="street" name="street" class="profile-input" autocomplete="address-line1">
+                </div>
+                <div class="row">
+                  <div class="field">
+                    <div class="value-label">Barangay</div>
+                    <div class="value-display" data-view="barangay"></div>
+                    <input type="text" id="barangay" name="barangay" class="profile-input">
+                  </div>
+                  <div class="field">
+                    <div class="value-label">City / municipality &amp; province</div>
+                    <div class="value-display" data-view="city"></div>
+                    <input type="text" id="city" name="city" class="profile-input" autocomplete="address-level2">
+                  </div>
+                </div>
+                <div class="field">
+                  <div class="value-label">Landmark / delivery instructions</div>
+                  <div class="value-display" data-view="landmark"></div>
+                  <input type="text" id="landmark" name="landmark" class="profile-input">
+                </div>
+              </section>
+            </div>
+
+            <!-- Action Side Card -->
+            <aside class="side-card">
+              <h2>Your Account</h2>
+              <p id="card-desc">Use your profile to keep your contact and delivery details together.</p>
+
+              <!-- View Mode Buttons -->
+              <div id="view-actions">
+                <button type="button" class="btn btn-primary" id="edit-btn">Edit profile</button>
+                <a class="sign-out" href="login.html" id="sign-out">Sign out</a>
+              </div>
+
+              <!-- Edit Mode Buttons (Hidden by default) -->
+              <div id="edit-actions" style="display: none;">
+                <button type="submit" class="btn btn-primary mb-2">Save changes</button>
+                <button type="button" class="btn btn-outline" id="cancel-btn">Cancel</button>
+              </div>
+            </aside>
+          </div>
+        </form>
+      </div>
+    </div>
+    <button type="button" id="return-to-top" aria-label="Return to top" title="Return to top">↑ Top</button>
+
+  </main>
+
+  <footer id="contact">
+    <div class="foot-top">
+      <a href="index.html" class="brand">
+        <img src="assets/logo-white.png" alt="PJP Gas Trading">
+      </a>
+      <ul>
+        <li>
+          <a href="about.html">About</a>
+        </li>
+        <li>
+          <a href="products-and-services.html">Products &amp; Services</a>
+        </li>
+        <li>
+          <a href="shop.html" class="btn-white">Padeliver Na!</a>
+        </li>
+      </ul>
+    </div>
+    <section class="contact-sec">
+      <h3>Contact</h3>
+      <p>
+        <a href="tel:+639182167935" style="color: #fff; text-decoration: none">0918-214-7935</a><br>
+        <a href="tel:+639178415771" style="color: #fff; text-decoration: none">0917-841-5771</a>
+      </p>
+    </section>
+    <section class="visit-sec">
+      <h3>Visit Us</h3>
+      <address style="font-style: normal">
+        Nieves Cruz St.<br />
+        Bunducan, Bocaue, Bulacan, Philippines<br />
+        (Katabi ng "DJ's Korean Baby Diapers")
+      </address>
+    </section>
+    <section class="map-sec">
+      <h3>Map</h3>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d603.1641932920595!2d120.94349078377157!3d14.788246294600894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sph!4v1795696767038!5m2!1sen!2sph"
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin">
+      </iframe>
+    </section>
+    <p class="legal">
+      © 2026 PJP Gas Trading. All rights reserved. Select images, trademarks, and product names are the
+      property of Sunrise LPG Refilling Plant Inc. and are used with permission.
+    </p>
+  </footer>
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      // 1. Return-to-top button
+      const returnToTopBtn = document.getElementById("return-to-top");
+      if (returnToTopBtn) {
+        const toggleReturnToTop = () => {
+          returnToTopBtn.classList.toggle("show", window.scrollY > 300);
+        };
+        window.addEventListener("scroll", toggleReturnToTop, { passive: true });
+        toggleReturnToTop();
+        returnToTopBtn.addEventListener("click", () => {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      // 2. Check active login session (supports both "Keep me signed in" and session-only login)
+      const activeStorage = localStorage.getItem("pjp_profile")
+        ? localStorage
+        : sessionStorage.getItem("pjp_profile")
+          ? sessionStorage
+          : null;
+
+      const storedUser = activeStorage
+        ? JSON.parse(activeStorage.getItem("pjp_profile"))
+        : null;
+
+      if (!storedUser || !storedUser.custId) {
+        window.location.replace("login.html");
+        return;
+      }
+
+      const profilePage = document.getElementById("profile-page");
+      const form = document.getElementById("profile-form");
+      const editBtn = document.getElementById("edit-btn");
+      const cancelBtn = document.getElementById("cancel-btn");
+      const signOutBtn = document.getElementById("sign-out");
+      const viewActions = document.getElementById("view-actions");
+      const editActions = document.getElementById("edit-actions");
+      const savedToast = document.getElementById("saved-toast");
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      let profileData = {
+        custId: storedUser.custId,
+        name: storedUser.name || "",
+        mobile: storedUser.mobile || "",
+        email: storedUser.email || "",
+        street: storedUser.street || "",
+        barangay: storedUser.barangay || "",
+        city: storedUser.city || "",
+        landmark: storedUser.landmark || ""
+      };
+
+      function setEditMode(isEditing) {
+        profilePage.classList.toggle("editing", isEditing);
+        profilePage.classList.toggle("is-editing", isEditing);
+        viewActions.style.display = isEditing ? "none" : "block";
+        editActions.style.display = isEditing ? "block" : "none";
+      }
+
+      function renderFields() {
+        const fields = ["name", "mobile", "email", "street", "barangay", "city", "landmark"];
+        fields.forEach((key) => {
+          const viewEl = document.querySelector(`[data-view="${key}"]`);
+          const inputEl = document.getElementById(key);
+          if (viewEl) viewEl.textContent = profileData[key] || "Not set";
+          if (inputEl) inputEl.value = profileData[key] || "";
+        });
+      }
+
+      function renderOrderHistory(orders) {
+        const leftColumn = document.querySelector("#profile-form .profile-grid > div");
+        if (!leftColumn) return;
+
+        let historySection = document.getElementById("order-history-section");
+        if (!historySection) {
+          historySection = document.createElement("section");
+          historySection.className = "profile-section";
+          historySection.id = "order-history-section";
+          leftColumn.appendChild(historySection);
+        }
+
+        if (!orders || orders.length === 0) {
+          historySection.innerHTML = `
+          <h2>Order History</h2>
+          <p class="text-muted mb-0">You haven't placed any orders yet.</p>
+        `;
+          return;
+        }
+
+        const rowsHtml = orders
+          .map((ord) => {
+            const displayStatus =
+              ord.DEL_STATUS === "Out for delivery" ? "Out for delivery" : ord.ORD_STATUS;
+            return `
+            <tr>
+              <td><a href="order-confirmation.html?id=${encodeURIComponent(ord.formattedRef)}">${ord.formattedRef}</a></td>
+              <td>${ord.formattedDate}</td>
+              <td>${ord.ORD_TYPE}</td>
+              <td>₱${Number(ord.ORD_TOTAL).toLocaleString("en-PH", { minimumFractionDigits: 2 })}</td>
+              <td><strong>${displayStatus}</strong></td>
+            </tr>
+          `;
+          })
+          .join("");
+
+        historySection.innerHTML = `
+        <h2>Order History</h2>
+        <div class="table-responsive">
+          <table class="table align-middle mb-0">
+            <thead>
+              <tr>
+                <th>Reference</th>
+                <th>Date</th>
+                <th>Type</th>
+                <th>Total</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+        </div>
+      `;
+      }
+
+      // 3. Load live profile & order history from MySQL
+      try {
+        const res = await fetch(`/api/customers/${profileData.custId}/profile`);
+        if (res.ok) {
+          const { customer, latestDelivery, orders } = await res.json();
+          profileData.name = customer.name;
+          profileData.mobile = customer.mobile;
+          profileData.email = customer.email;
+
+          if (latestDelivery) {
+            if (!profileData.street) profileData.street = latestDelivery.DEL_STREET || "";
+            if (!profileData.barangay) profileData.barangay = latestDelivery.DEL_BRGY || "";
+            if (!profileData.city) profileData.city = latestDelivery.DEL_CITY_PROV || "";
+            if (!profileData.landmark) profileData.landmark = latestDelivery.DEL_LANDMARK || "";
+          }
+
+          activeStorage.setItem("pjp_profile", JSON.stringify(profileData));
+          renderOrderHistory(orders);
+        }
+      } catch (err) {
+        console.error("Could not load profile from server:", err);
+      }
+
+      renderFields();
+      setEditMode(false);
+
+      // 4. Button & Form Handlers
+      editBtn.addEventListener("click", () => setEditMode(true));
+
+      cancelBtn.addEventListener("click", () => {
+        ["name-field", "mobile-field", "email-field"].forEach((id) => {
+          document.getElementById(id).classList.remove("has-error");
+        });
+        renderFields();
+        setEditMode(false);
+      });
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById("name").value.trim();
+        const mobile = document.getElementById("mobile").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const street = document.getElementById("street").value.trim();
+        const barangay = document.getElementById("barangay").value.trim();
+        const city = document.getElementById("city").value.trim();
+        const landmark = document.getElementById("landmark").value.trim();
+
+        document.getElementById("name-field").classList.toggle("has-error", !name);
+        document.getElementById("mobile-field").classList.toggle("has-error", !mobile);
+        document
+          .getElementById("email-field")
+          .classList.toggle("has-error", !email || !emailPattern.test(email));
+
+        if (!name || !mobile || !email || !emailPattern.test(email)) return;
+
+        const res = await fetch(`/api/customers/${profileData.custId}`, {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ name, mobile, email })
+        });
+
+        const updated = await res.json();
+        if (!res.ok) {
+          alert(updated.error || "Could not update profile.");
+          return;
+        }
+
+        profileData = {
+          ...profileData,
+          name: updated.name,
+          mobile: updated.mobile,
+          email: updated.email,
+          street,
+          barangay,
+          city,
+          landmark
+        };
+
+        activeStorage.setItem("pjp_profile", JSON.stringify(profileData));
+        renderFields();
+        setEditMode(false);
+
+        if (savedToast) {
+          savedToast.textContent = "Your changes have been saved.";
+          savedToast.classList.add("show");
+          setTimeout(() => savedToast.classList.remove("show"), 3000);
+        }
+      });
+
+      signOutBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        localStorage.removeItem("pjp_profile");
+        sessionStorage.removeItem("pjp_profile");
+        window.location.href = "login.html";
+      });
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stock Management | PJP Gas Trading</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <script src="js/stock.js" defer>event.preventDefault();</script>
+</head>
+
+<body>
+
+  <header class="navbar navbar-expand-lg fixed-top navbar-dark px-3 px-md-5">
+    <a href="index.html" class="brand">
+      <img src="assets/logo-white.png" alt="PJP Gas Trading">
+    </a>
+
+    <nav class="collapse navbar-collapse justify-content-end" id="mainMenu">
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products-and-services.html">Products &amp; Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="stock-container">
+    <div class="shop-auth-group" id="shop-auth-group">
+      <a href="login.html" class="admin-btn" id="auth-link">LOG IN / SIGN UP</a>
+    </div>
+    <div class="stock-header">
+      <div>
+        <h1>Administrator</h1>
+        <h2>Stock Management</h2>
+        <p>Adjust available units, then save your changes to update the shop.</p>
+      </div>
+      <a href="orders-admin.html" class="btn-red-2 orders-btn">Orders</a>
+    </div>
+
+    <!-- SHOP STATUS -->
+    <section class="shop-status-section">
+      <h2>Shop Status</h2>
+      <div class="shop-status">
+        <button type="button" class="status-btn open-status active" id="open-shop">
+          <span class="status-icon">✓</span> Open
+        </button>
+        <button type="button" class="status-btn closed-status" id="close-shop">
+          <span class="status-icon">✕</span> Closed
+        </button>
+      </div>
+    </section>
+
+    <!-- STOCK TABLE -->
+    <section class="stock-table-section">
+      <div class="table-responsive">
+        <table class="table align-middle mb-0 stock-table">
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Saved stock</th>
+              <th>Adjust stock</th>
+              <th>CHANGE PRICE</th>
+              <th>Availability</th>
+            </tr>
+          </thead>
+          <tbody>
+
+            <tr data-product="11kg-cylinder">
+              <td>11 kg Cylinder (MGas)</td>
+              <td class="saved-stock">24</td>
+              <td class="stock-adjustment">
+                <button class="stock-btn decrease" type="button">-</button>
+                <span class="stock-quantity">24</span>
+                <button class="stock-btn increase" type="button">+</button>
+              </td>
+              <td class="change-price">
+
+              </td>
+              <td class="availability">In stock</td>
+            </tr>
+
+            <tr data-product="5kg-cylinder">
+              <td>5 kg Cylinder</td>
+              <td class="saved-stock">18</td>
+              <td class="stock-adjustment">
+                <button class="stock-btn decrease" type="button">-</button>
+                <span class="stock-quantity">18</span>
+                <button class="stock-btn increase" type="button">+</button>
+              </td>
+              <td class="change-price">
+
+              </td>
+              <td class="availability">In stock</td>
+            </tr>
+
+            <tr data-product="2.7kg-cylinder">
+              <td>2.7 kg Cylinder (SuperKalan)</td>
+              <td class="saved-stock">12</td>
+              <td class="stock-adjustment">
+                <button class="stock-btn decrease" type="button">-</button>
+                <span class="stock-quantity">12</span>
+                <button class="stock-btn increase" type="button">+</button>
+              </td>
+              <td class="change-price">
+
+              </td>
+              <td class="availability">In stock</td>
+            </tr>
+
+            <tr data-product="double-burner">
+              <td>Double Burner</td>
+              <td class="saved-stock">8</td>
+              <td class="stock-adjustment">
+                <button class="stock-btn decrease" type="button">-</button>
+                <span class="stock-quantity">8</span>
+                <button class="stock-btn increase" type="button">+</button>
+              </td>
+              <td class="change-price">
+
+              </td>
+              <td class="availability">In stock</td>
+            </tr>
+
+            <tr data-product="single-burner">
+              <td>Single Burner</td>
+              <td class="saved-stock">10</td>
+              <td class="stock-adjustment">
+                <button class="stock-btn decrease" type="button">-</button>
+                <span class="stock-quantity">10</span>
+                <button class="stock-btn increase" type="button">+</button>
+              </td>
+              <td class="change-price">
+
+              </td>
+              <td class="availability">In stock</td>
+            </tr>
+
+            <tr data-product="superkalan-burner">
+              <td>SuperKalan Burner</td>
+              <td class="saved-stock">6</td>
+              <td class="stock-adjustment">
+                <button class="stock-btn decrease" type="button">-</button>
+                <span class="stock-quantity">6</span>
+                <button class="stock-btn increase" type="button">+</button>
+              </td>
+              <td class="change-price">
+
+              </td>
+              <td class="availability">In stock</td>
+            </tr>
+
+            <tr data-product="regulator-no-gauge">
+              <td>Gas Regulator · No gauge</td>
+              <td class="saved-stock">15</td>
+              <td class="stock-adjustment">
+                <button class="stock-btn decrease" type="button">-</button>
+                <span class="stock-quantity">15</span>
+                <button class="stock-btn increase" type="button">+</button>
+              </td>
+              <td class="change-price">
+
+              </td>
+              <td class="availability">In stock</td>
+            </tr>
+
+            <tr data-product="regulator-with-gauge">
+              <td>Gas Regulator · With gauge</td>
+              <td class="saved-stock">9</td>
+              <td class="stock-adjustment">
+                <button class="stock-btn decrease" type="button">-</button>
+                <span class="stock-quantity">9</span>
+                <button class="stock-btn increase" type="button">+</button>
+              </td>
+              <td class="change-price">
+
+              </td>
+              <td class="availability">In stock</td>
+            </tr>
+
+            <tr data-product="gas-hose">
+              <td>Gas Hose · 1.8 meters</td>
+              <td class="saved-stock">20</td>
+              <td class="stock-adjustment">
+                <button class="stock-btn decrease" type="button">-</button>
+                <span class="stock-quantity">20</span>
+                <button class="stock-btn increase" type="button">+</button>
+              </td>
+              <td class="change-price">
+
+              </td>
+              <td class="availability">In stock</td>
+            </tr>
+
+            <tr data-product="gasket-11kg">
+              <td>Gasket · For 11 kg</td>
+              <td class="saved-stock">30</td>
+              <td class="stock-adjustment">
+                <button class="stock-btn decrease" type="button">-</button>
+                <span class="stock-quantity">30</span>
+                <button class="stock-btn increase" type="button">+</button>
+              </td>
+              <td class="change-price">
+
+              </td>
+              <td class="availability">In stock</td>
+            </tr>
+
+            <tr data-product="gasket-2.7kg">
+              <td>Gasket · For 2.7 kg</td>
+              <td class="saved-stock">30</td>
+              <td class="stock-adjustment">
+                <button class="stock-btn decrease" type="button">-</button>
+                <span class="stock-quantity">30</span>
+                <button class="stock-btn increase" type="button">+</button>
+              </td>
+              <td class="change-price">
+
+              </td>
+              <td class="availability">In stock</td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="stock-actions">
+      <button type="button" id="save-stock" class="btn btn-brand btn-sm save-stock-btn">Save stock changes</button>
+      <button type="button" id="discard-stock" class="btn btn-brand-outline btn-sm discard-stock-btn">Discard
+        changes</button>
+      <a href="shop.html" class="btn btn-brand-outline btn-sm view-shop-btn">View shop</a>
+    </div>
+
+    <p class="stock-note">Use + and - to adjust units. Stock cannot go below zero. Save before viewing shop changes.</p>
+
+  </main>
+
+  <footer id="contact">
+    <div class="foot-top">
+      <a class="brand" href="index.html"><img src="assets/logo-white.png" alt="PJP Gas Trading"></a>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products-and-services.html">Products &amp; Services</a></li>
+      </ul>
+    </div>
+
+    <section class="contact-sec">
+      <h3>Contact</h3>
+      <p>0918-214-7935<br>0917-841-5771</p>
+    </section>
+
+    <section class="visit-sec">
+      <h3>Visit Us</h3>
+      <address>Nieves Cruz St.<br>Bunducan, Bocaue, Bulacan, Philippines<br>(Katabi ng "DJ's Korean Baby Diapers")
+      </address>
+    </section>
+
+    <section class="map-sec">
+      <h3>Map</h3>
+      <iframe src="https://www.google.com/maps?q=Nieves+Cruz+St+Bunducan+Bocaue+Bulacan&amp;output=embed"
+        title="Map to PJP Gas Trading" loading="lazy"></iframe>
+    </section>
+
+    <p class="legal">© 2026 PJP Gas Trading. All rights reserved. Select images, trademarks, and product names are the
+      property of Sunrise LPG Refilling Plant Inc. and are used with permission.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const returnToTopBtn = document.getElementById("return-to-top");
+      if (!returnToTopBtn) return;
+
+      const toggleReturnToTop = () => {
+        returnToTopBtn.classList.toggle("show", window.scrollY > 300);
+      };
+
+      window.addEventListener("scroll", toggleReturnToTop, { passive: true });
+      toggleReturnToTop();
+
+      returnToTopBtn.addEventListener("click", () => {
+        window.scrollTo({
+          top: 0,
+          behavior: "smooth"
+        });
+      });
+    });
+    if (!sessionStorage.getItem("pjp_admin_session")) {
+      window.location.replace("admin.html");
+    }
+  </script>
+</body>
+
+</html>
