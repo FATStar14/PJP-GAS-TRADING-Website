@@ -174,4 +174,15 @@ No automated test suite is currently configured. Before deployment, manually ver
 5. Admin stock, price, and order-status updates.
 6. Customer profile updates.
 
+MADE BY GROUP 5 of 2ITD
+University of Santo Tomas
+College of Information and Computing Sciences
+
+Members:
+Bautista, France
+Correa, Guian Raphael
+Dural, Giorgio
+San Pablo, Patrick Joseph
+Yaneza, Izaiah Drake
+
 **This README file was created using Microsoft Copilot AI.
