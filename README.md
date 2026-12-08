@@ -42,6 +42,7 @@ This is a full-stack website for advertising the business and managing LPG order
 `-- public/
     |-- index.html            # Landing page
     |-- shop.html             # Product catalog
+    |-- contact.html          # Contact numbers and emergency hotlines
     |-- cart.html             # Cart and checkout
     |-- login.html            # Customer login
     |-- Signup.html           # Customer signup
