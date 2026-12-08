@@ -1,6 +1,6 @@
 # PJP Gas Trading
 
-PJP Gas Trading is a full-stack LPG sales and order management application for Sunrise LPG cylinders and gas accessories. It provides a customer-facing storefront, shopping cart, customer accounts, order tracking, and a staff/admin dashboard for inventory and order management.
+This is a full-stack website for advertising the business and managing LPG orders for PJP Gas Trading. It provides a customer-facing storefront, shopping cart, customer accounts, order tracking, and a staff/admin dashboard for inventory and order management.
 
 ## Features
 
