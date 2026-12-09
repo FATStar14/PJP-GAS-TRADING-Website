@@ -1241,7 +1241,7 @@ nav a:hover {
 
 .tank-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 24px;
     align-items: end;
     text-align: center;
@@ -1302,7 +1302,7 @@ nav a:hover {
 
 .accessory-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 28px 16px;
     text-align: center;
     align-items: end;

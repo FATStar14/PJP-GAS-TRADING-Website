@@ -48,7 +48,34 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
-    sessionStorage.setItem(ADMIN_SESSION_KEY, JSON.stringify(data));
-    window.location.href = "stock-management.html";
+    form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    clearAlert();
+
+    try {
+      const res = await fetch("/api/admin/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          email: emailInput.value.trim(),
+          password: passwordInput.value
+        })
+      });
+
+      const data = await res.json();
+      if (!res.ok) {
+        showAlert(data.error || "Invalid staff email or password. Access denied.");
+        passwordInput.value = "";
+        passwordInput.focus();
+        return;
+      }
+
+      sessionStorage.setItem(ADMIN_SESSION_KEY, JSON.stringify(data));
+      window.location.href = "stock-management.html";
+    } catch (err) {
+      console.error("Login request failed:", err);
+      showAlert("Cannot reach server. Make sure you opened http://localhost:3000/admin.html.");
+    }
+  });
   });
 });
