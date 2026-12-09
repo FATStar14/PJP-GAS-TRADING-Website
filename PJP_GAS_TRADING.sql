@@ -341,9 +341,7 @@ VALUES (999, 1, '2026-11-23', 'Delivery', 950.00, 'Pending');
 INSERT INTO orders (CUST_ID, STF_ID, ORD_DATE, ORD_TYPE, ORD_TOTAL, ORD_STATUS)
 VALUES (1, 1, '2026-11-23', 'Same-Day Express', 950.00, 'Pending');
 */
-UPDATE pjp_gas_trading.staff
-SET STF_PASS = '$2b$10$Nkaiejs5r961r1mPI6ZnFejoE7uo5Ap3sreRUmQUMrjCZrGFsyRl6'
-WHERE STF_EMAIL = 'patrick.sanpablo@pjpgastrading.com';
+
 SELECT STF_PASS FROM staff;
 /*RETRIEVE ALL FORMATTED RECORDS TO CONFIRM OUTPUT ACCURACY*/
 SELECT * FROM vw_customer;
